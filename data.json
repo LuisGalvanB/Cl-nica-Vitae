@@ -1,0 +1,170 @@
+{
+  "clinic": {
+    "name": "Clínica Vitae",
+    "tagline": "Excelencia médica desde 1998",
+    "foundedYear": 1998,
+    "nit": "900.123.456-7",
+    "accreditation": "ISO 9001:2015",
+    "stats": {
+      "patientsServed": 85000,
+      "specialists": 48,
+      "yearsActive": 26,
+      "satisfaction": 97
+    },
+    "contact": {
+      "address": "Calle 72 #10-35, Chapinero, Bogotá D.C.",
+      "phone": "+57 (1) 312-4500",
+      "whatsapp": "+57 314 000 0000",
+      "email": "info@clinicavitae.com",
+      "emergencies": "+57 (1) 312-4599",
+      "hours": {
+        "weekdays": "Lunes a Viernes: 7:00 AM – 8:00 PM",
+        "saturday": "Sábados: 8:00 AM – 2:00 PM",
+        "sunday": "Urgencias 24/7"
+      },
+      "social": {
+        "facebook": "https://facebook.com/clinicavitae",
+        "instagram": "https://instagram.com/clinicavitae",
+        "linkedin": "https://linkedin.com/company/clinicavitae"
+      },
+      "coordinates": {
+        "lat": 4.6588,
+        "lng": -74.0555
+      }
+    }
+  },
+  "specialties": [
+    {
+      "id": "cardiology",
+      "icon": "❤️",
+      "name": "Cardiología",
+      "description": "Diagnóstico y tratamiento de enfermedades del corazón con equipos de última generación.",
+      "procedures": ["Ecocardiografía", "Holter 24h", "Prueba de esfuerzo", "Cateterismo cardíaco"]
+    },
+    {
+      "id": "neurology",
+      "icon": "🧠",
+      "name": "Neurología",
+      "description": "Atención especializada en trastornos del sistema nervioso central y periférico.",
+      "procedures": ["Electroencefalograma", "Resonancia cerebral", "Electromiografía"]
+    },
+    {
+      "id": "internal",
+      "icon": "🩺",
+      "name": "Medicina Interna",
+      "description": "Evaluación integral del adulto, manejo de enfermedades crónicas y agudas.",
+      "procedures": ["Consulta general", "Control de crónicos", "Chequeo ejecutivo"]
+    },
+    {
+      "id": "pediatrics",
+      "icon": "👶",
+      "name": "Pediatría",
+      "description": "Cuidado médico completo para niños desde el nacimiento hasta la adolescencia.",
+      "procedures": ["Crecimiento y desarrollo", "Vacunación", "Urgencias pediátricas"]
+    },
+    {
+      "id": "orthopedics",
+      "icon": "🦴",
+      "name": "Ortopedia",
+      "description": "Tratamiento de lesiones y enfermedades del sistema músculo-esquelético.",
+      "procedures": ["Artroplastia", "Artroscopía", "Rehabilitación", "Columna"]
+    },
+    {
+      "id": "dermatology",
+      "icon": "🔬",
+      "name": "Dermatología",
+      "description": "Diagnóstico y tratamiento de afecciones de piel, cabello y uñas.",
+      "procedures": ["Biopsia de piel", "Dermatoscopía", "Tratamiento acné", "Cirugía menor"]
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dra. Ana Gómez Vargas",
+      "specialty": "Cardiología",
+      "subspecialty": "Cardiología Intervencionista",
+      "experience": 18,
+      "education": "Universidad de los Andes · Fellow Johns Hopkins",
+      "avatar": "👩‍⚕️",
+      "languages": ["Español", "Inglés"]
+    },
+    {
+      "id": 2,
+      "name": "Dr. Carlos Herrera Ospina",
+      "specialty": "Neurología",
+      "subspecialty": "Neurología Clínica",
+      "experience": 22,
+      "education": "Universidad Nacional · Especialista Clínica Barraquer",
+      "avatar": "👨‍⚕️",
+      "languages": ["Español", "Francés"]
+    },
+    {
+      "id": 3,
+      "name": "Dra. Luisa Martínez Cano",
+      "specialty": "Medicina Interna",
+      "subspecialty": "Endocrinología",
+      "experience": 14,
+      "education": "Universidad Javeriana · Magíster en Salud Pública",
+      "avatar": "👩‍⚕️",
+      "languages": ["Español"]
+    },
+    {
+      "id": 4,
+      "name": "Dr. Andrés Torres Mejía",
+      "specialty": "Pediatría",
+      "subspecialty": "Neonatología",
+      "experience": 10,
+      "education": "Universidad del Rosario · Fellow Hospital Infantil",
+      "avatar": "👨‍⚕️",
+      "languages": ["Español", "Inglés"]
+    }
+  ],
+  "technologies": [
+    { "id": "mri",       "name": "Resonancia Magnética 3T",      "category": "imaging",  "description": "Imágenes de alta resolución para diagnóstico preciso sin radiación." },
+    { "id": "ct",        "name": "Tomografía Computarizada 128",  "category": "imaging",  "description": "TC multicorte de última generación con dosis mínima de radiación." },
+    { "id": "echo4d",    "name": "Ecocardiografía 4D",            "category": "imaging",  "description": "Visualización cardíaca tridimensional en tiempo real." },
+    { "id": "lab",       "name": "Laboratorio Automatizado",      "category": "lab",      "description": "Resultados en menos de 4 horas con máxima precisión." },
+    { "id": "laparo",    "name": "Cirugía Laparoscópica",          "category": "surgical", "description": "Mínima invasión, menor dolor y recuperación rápida." },
+    { "id": "tele",      "name": "Telemedicina 24/7",              "category": "digital",  "description": "Consultas virtuales con todos nuestros especialistas desde casa." }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "patientName": "María P.",
+      "role": "Paciente — Cardiología",
+      "text": "Excelente atención desde el primer momento. Los médicos son muy profesionales y el personal muy amable. Me sentí en muy buenas manos.",
+      "rating": 5,
+      "date": "2024-09-15"
+    },
+    {
+      "id": 2,
+      "patientName": "Jhon R.",
+      "role": "Paciente — Neurología",
+      "text": "La tecnología que tienen es impresionante. Mi diagnóstico fue rápido y preciso. Totalmente recomendado para toda la familia.",
+      "rating": 5,
+      "date": "2024-10-02"
+    },
+    {
+      "id": 3,
+      "patientName": "Carolina V.",
+      "role": "Paciente — Pediatría",
+      "text": "Llevé a mis hijos a pediatría y quedé encantada. El Dr. Torres es increíble con los niños, muy paciente y empático.",
+      "rating": 5,
+      "date": "2024-11-20"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo agendo una cita?",
+      "answer": "Puedes agendar tu cita en línea a través de nuestro formulario web, llamando al +57 (1) 312-4500 o por WhatsApp."
+    },
+    {
+      "question": "¿Aceptan todas las EPS?",
+      "answer": "Trabajamos con las principales EPS del país y también atendemos pacientes particulares y con pólizas de medicina prepagada."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en entregarse un resultado de laboratorio?",
+      "answer": "La mayoría de exámenes de laboratorio de rutina están disponibles en menos de 4 horas. Algunos exámenes especializados pueden tomar 24-48 horas."
+    }
+  ]
+}

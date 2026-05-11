@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Clínica Vitae — Atención médica de excelencia. Especialistas en medicina interna, cardiología, neurología y más. Tu salud, nuestra misión." />
+    <meta name="keywords" content="clínica, médicos, salud, cardiología, neurología, medicina interna, Colombia" />
+    <meta name="author" content="Clínica Vitae" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://clinicavitae.com/" />
+    <meta property="og:title" content="Clínica Vitae — Excelencia Médica" />
+    <meta property="og:description" content="Atención médica integral con los más altos estándares de calidad." />
+    <meta property="og:image" content="https://clinicavitae.com/og-image.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Clínica Vitae" />
+    <meta name="twitter:description" content="Excelencia médica a tu alcance." />
+
+    <title>Clínica Vitae — Excelencia Médica</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="nav-inner">
+        <a href="#" class="logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Clínica <em>Vitae</em></span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#inicio">Inicio</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#equipo">Equipo</a>
+          <a href="#tecnologia">Tecnología</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <a href="#cita" class="btn-cita">Agendar Cita</a>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="hero-content">
+        <span class="hero-tag">Desde 1998 · Bogotá, Colombia</span>
+        <h1 class="hero-title">
+          Tu salud<br/>merece<br/><em>excelencia.</em>
+        </h1>
+        <p class="hero-sub">Medicina especializada con tecnología de vanguardia y el cuidado humano que mereces.</p>
+        <div class="hero-actions">
+          <a href="#cita" class="btn-primary">Agendar Cita →</a>
+          <a href="#especialidades" class="btn-ghost">Ver Especialidades</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong id="countPacientes">0</strong><span>Pacientes atendidos</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>48+</strong><span>Especialistas</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><strong>26</strong><span>Años de experiencia</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="card-pulse">
+            <svg viewBox="0 0 200 80" class="heartbeat-svg">
+              <polyline class="heartbeat-line" points="0,40 30,40 45,15 55,65 65,25 75,55 85,40 200,40"/>
+            </svg>
+          </div>
+          <p class="card-label">Monitoreo en tiempo real</p>
+        </div>
+        <div class="floating-badge badge-1">🩺 Atención 24/7</div>
+        <div class="floating-badge badge-2">🏆 ISO 9001:2015</div>
+      </div>
+    </section>
+
+    <!-- ESPECIALIDADES -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Nuestras Especialidades</span>
+          <h2>Cuidado integral<br/>en cada área</h2>
+        </div>
+        <div class="cards-grid" id="especialidadesGrid">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section class="section section-dark" id="equipo">
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-tag">Nuestro Equipo</span>
+          <h2>Médicos comprometidos<br/>con tu bienestar</h2>
+        </div>
+        <div class="doctors-grid" id="doctorsGrid">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGÍA -->
+    <section class="section" id="tecnologia">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tecnología</span>
+          <h2>Equipos de última<br/>generación</h2>
+        </div>
+        <div class="tech-list" id="techList">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section section-accent" id="testimonios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Testimonios</span>
+          <h2>Lo que dicen<br/>nuestros pacientes</h2>
+        </div>
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Filled by JS -->
+        </div>
+        <div class="testimonial-dots" id="testDots"></div>
+      </div>
+    </section>
+
+    <!-- CITA -->
+    <section class="section" id="cita">
+      <div class="container">
+        <div class="cita-wrapper">
+          <div class="cita-info">
+            <span class="section-tag">Agenda tu cita</span>
+            <h2>Empieza hoy tu<br/>camino a la salud</h2>
+            <ul class="cita-bullets">
+              <li>✦ Confirmación inmediata por email</li>
+              <li>✦ Sin tiempos de espera prolongados</li>
+              <li>✦ Atención personalizada</li>
+              <li>✦ Resultados en línea</li>
+            </ul>
+          </div>
+          <div class="cita-form-wrapper">
+            <div class="form-card">
+              <h3>Solicitar Cita</h3>
+              <div class="form-group">
+                <label>Nombre completo</label>
+                <input type="text" id="nombreInput" placeholder="Tu nombre" />
+              </div>
+              <div class="form-group">
+                <label>Correo electrónico</label>
+                <input type="email" id="emailInput" placeholder="correo@ejemplo.com" />
+              </div>
+              <div class="form-group">
+                <label>Especialidad</label>
+                <select id="especialidadSelect">
+                  <option value="">Seleccionar especialidad</option>
+                  <option>Medicina Interna</option>
+                  <option>Cardiología</option>
+                  <option>Neurología</option>
+                  <option>Pediatría</option>
+                  <option>Ortopedia</option>
+                  <option>Dermatología</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Fecha preferida</label>
+                <input type="date" id="fechaInput" />
+              </div>
+              <button class="btn-primary full" id="submitCita">Confirmar Cita →</button>
+              <div class="form-success" id="formSuccess" style="display:none">
+                <span>✅ ¡Cita agendada exitosamente! Te contactaremos pronto.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-dark" id="contacto">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tag light">Contacto</span>
+            <h2 style="color:#fff">Estamos aquí<br/>para ayudarte</h2>
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="ci-icon">📍</span>
+                <div>
+                  <strong>Dirección</strong>
+                  <p>Calle 72 #10-35, Bogotá, Colombia</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="ci-icon">📞</span>
+                <div>
+                  <strong>Teléfono</strong>
+                  <p>+57 (1) 312-4500</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="ci-icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>info@clinicavitae.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="ci-icon">🕐</span>
+                <div>
+                  <strong>Horario</strong>
+                  <p>Lun–Vie 7am–8pm · Sáb 8am–2pm</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <span>📍 Ver en Google Maps</span>
+              <p>Calle 72 #10-35, Bogotá</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">Clínica <em>Vitae</em></span>
+            <p>Excelencia médica desde 1998.<br/>Tu salud, nuestra razón de ser.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Servicios</h4>
+            <a href="#">Medicina Interna</a>
+            <a href="#">Cardiología</a>
+            <a href="#">Neurología</a>
+            <a href="#">Pediatría</a>
+          </div>
+          <div class="footer-links">
+            <h4>Institución</h4>
+            <a href="#">Sobre nosotros</a>
+            <a href="#">Equipo médico</a>
+            <a href="#">Certificaciones</a>
+            <a href="#">Trabaja con nosotros</a>
+          </div>
+          <div class="footer-links">
+            <h4>Legal</h4>
+            <a href="#">Política de privacidad</a>
+            <a href="#">Términos de uso</a>
+            <a href="#">Habeas Data</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2024 Clínica Vitae. Todos los derechos reservados.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
